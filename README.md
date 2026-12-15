@@ -10,9 +10,9 @@
 
 ## Olá, eu sou o Raul
 
-Sou estudante de **Ciência da Computação na UVV**, no **5º período EAD**, e moro em **Vila Velha, ES**. Gosto de transformar uma ideia em um produto que as pessoas consigam usar de verdade, cuidando do caminho inteiro: banco de dados, API, interface, testes e publicação.
+Sou estudante de **Ciência da Computação na UVV**, no **5º período EAD**, e moro em **Vila Velha, ES**. O que eu mais gosto de fazer é pegar uma ideia e transformar em um produto que as pessoas consigam usar de verdade, cuidando do caminho inteiro: banco de dados, API, interface, testes e publicação.
 
-Estou em busca de um **estágio em tecnologia**. Tenho interesse em desenvolvimento, suporte, infraestrutura, qualidade e dados, e quero aprender trabalhando com problemas reais ao lado de uma equipe.
+Estou em busca de um **estágio em tecnologia** e tenho interesse em desenvolvimento, suporte, infraestrutura, qualidade e dados. Quero aprender trabalhando com problemas reais, ao lado de uma equipe, e levar para esse trabalho o que já venho construindo nos meus projetos.
 
 ```text
 📍 Vila Velha, ES
@@ -23,9 +23,11 @@ Estou em busca de um **estágio em tecnologia**. Tenho interesse em desenvolvime
 
 ## Garona
 
-Meu projeto principal é o **Garona**, uma plataforma para quem vive cultura automotiva registrar cada etapa da evolução do carro. Hoje ele está em **beta fechado**, com PWA publicado, build Android e uma lista de espera para o próximo lote de acesso.
+Meu projeto principal é o **Garona**, uma plataforma para quem vive cultura automotiva registrar cada etapa da evolução do carro: o que foi feito, quando foi feito, quanto custou e como o projeto mudou ao longo do tempo. A ideia nasceu da minha própria vivência com carro de projeto e da vontade de guardar essa história em um lugar só, em vez de deixar tudo espalhado entre fotos, conversas e memória.
 
-Construí o Garona de ponta a ponta com **Flutter, FastAPI e PostgreSQL**. Ele tem garagem, diário de evolução, feed, encontros, equipes com chat, mensagens, notificações push e moderação. Também cuido da parte que quase ninguém vê: autenticação, testes, integração contínua, deploys separados e monitoramento dos serviços.
+Hoje o Garona está em **beta fechado**, com PWA publicado, build Android e uma lista de espera para o próximo lote de acesso. Eu prefiro abrir aos poucos, corrigindo o que aparece no uso real antes de liberar para mais gente.
+
+Construí o Garona de ponta a ponta com **Flutter, FastAPI e PostgreSQL**. Ele tem garagem, diário de evolução, feed, encontros, equipes com chat, mensagens, notificações push e moderação. Também cuido da parte que quase ninguém vê, mas que decide se o produto aguenta o uso: autenticação, testes automatizados, integração contínua, deploys separados de frontend e backend e monitoramento dos serviços em produção, com Cloudflare, Render e Supabase na infraestrutura.
 
 - Site: [garona.app](https://garona.app)
 - Instagram: [@garona.app](https://instagram.com/garona.app)
@@ -35,7 +37,7 @@ Construí o Garona de ponta a ponta com **Flutter, FastAPI e PostgreSQL**. Ele t
 
 ### PostoGestão
 
-Projeto acadêmico client-server com API REST em **Kotlin e Spring Boot**, banco **PostgreSQL**, interface desktop em **Lazarus/Object Pascal** e integração com a ViaCEP via HTTP/JSON.
+Projeto acadêmico client-server que fiz para praticar arquitetura em camadas de verdade: API REST em **Kotlin e Spring Boot**, banco **PostgreSQL**, interface desktop em **Lazarus/Object Pascal** consumindo a API e integração com a ViaCEP via HTTP/JSON para preencher endereço a partir do CEP.
 
 ### Portfólio
 
@@ -52,7 +54,7 @@ Minha apresentação profissional, projetos e formas de contato estão em [raull
 
 ## Como eu trabalho
 
-Eu prefiro quebrar uma funcionalidade grande em entregas menores, testar o que foi feito e registrar as decisões importantes. Também uso branches e pull requests nos meus projetos pessoais, porque isso me ajuda a manter o trabalho organizado e a revisar o que mudou antes de publicar.
+Eu prefiro quebrar uma funcionalidade grande em entregas menores, testar o que foi feito e registrar as decisões importantes. Também uso branches e pull requests nos meus projetos pessoais, porque isso me ajuda a manter o trabalho organizado e a revisar o que mudou antes de publicar. Quando algo quebra em produção, gosto de entender a causa antes de sair corrigindo, para o mesmo problema não voltar na semana seguinte.
 
 ## Contato
 
